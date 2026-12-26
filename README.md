@@ -21,9 +21,7 @@
 
 ## 🔥 GitHub Streak
 
-\<p align="center">
-\<img src="[https://streak-stats.demolab.com?user=Vishnuwilson2006&theme=tokyonight](https://streak-stats.demolab.com?user=Vishnuwilson2006\&theme=tokyonight)" />
-\</p>
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Vishnuwilson2006&theme=tokyonight](https://streak-stats.demolab.com?user=Vishnuwilson2006\&theme=tokyonight)" /> \</p>
 
 ## 🌐 Connect With Me
 
@@ -34,3 +32,4 @@
 ---
 
 \<p align="center">⭐ Thanks for visiting my profile!\</p>
+
